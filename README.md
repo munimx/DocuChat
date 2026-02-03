@@ -43,24 +43,28 @@
 
 **No programming knowledge required!** Just download and install:
 
-| Platform | Download | Instructions |
-|----------|----------|--------------|
-| **macOS** | [Download .dmg](https://github.com/munimahmad/DocuChat/releases/latest) | Open the .dmg file, drag DocuChat to Applications folder |
-| **Windows** | [Download .exe](https://github.com/munimahmad/DocuChat/releases/latest) | Run the installer and follow the prompts |
-| **Linux** | [Download .AppImage](https://github.com/munimahmad/DocuChat/releases/latest) | Make executable and run: `chmod +x DocuChat*.AppImage && ./DocuChat*.AppImage` |
+| Platform    | Download                                                                     | Instructions                                                                   |
+| ----------- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| **macOS**   | [Download .dmg](https://github.com/munimahmad/DocuChat/releases/latest)      | Open the .dmg file, drag DocuChat to Applications folder                       |
+| **Windows** | [Download .exe](https://github.com/munimahmad/DocuChat/releases/latest)      | Run the installer and follow the prompts                                       |
+| **Linux**   | [Download .AppImage](https://github.com/munimahmad/DocuChat/releases/latest) | Make executable and run: `chmod +x DocuChat*.AppImage && ./DocuChat*.AppImage` |
 
 #### macOS First-Time Setup
+
 If macOS shows "DocuChat can't be opened":
+
 1. Right-click (or Control+click) the app
 2. Select **Open** from the menu
 3. Click **Open** in the dialog
 
 #### Prerequisites
+
 - **ChromaDB** (for document storage): You need Docker installed and running:
   ```bash
   docker run -d --name chromadb -p 8000:8000 chromadb/chroma
   ```
-  Or use [Docker Desktop](https://www.docker.com/products/docker-desktop/) (easy GUI option)
+  Or use [Docker Desktop](https://www.docker.com/products/docker-desktop/) (easy
+  GUI option)
 
 ---
 
