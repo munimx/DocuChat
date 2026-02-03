@@ -313,9 +313,7 @@ export default function Sidebar({ collapsed, onToggle }: SidebarProps) {
         <div className='p-3 border-t border-gray-200 dark:border-dark-700'>
           <div className='flex items-center justify-center gap-2'>
             <img src={logo} alt='DocuChat' className='w-4 h-4' />
-            <p className='text-xs text-dark-400 dark:text-dark-500'>
-              v1.0.0
-            </p>
+            <p className='text-xs text-dark-400 dark:text-dark-500'>v1.0.0</p>
           </div>
         </div>
       )}
