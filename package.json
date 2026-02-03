@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "description": "Cross-Platform AI PDF Assistant - Intelligent Q&A over PDF documents",
   "main": "dist/main/main.cjs",
-  "author": "DocuChat Team",
+  "author": {
+    "name": "DocuChat Team",
+    "email": "munimx@users.noreply.github.com"
+  },
   "license": "MIT",
   "type": "module",
   "scripts": {
